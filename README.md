@@ -25,14 +25,17 @@ Languages
 
 Data
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,anaconda" />
+  <img src="https://skillicons.dev/icons?i=postgres,anaconda,sklearn" />
   <img src="icons/databricks.svg" width="48" alt="Databricks" />
+  <img src="icons/duckdb.svg" width="48" alt="DuckDB" />
+  <img src="icons/jupyter.svg" width="48" alt="Jupyter" />
 </p>
 
 BI & Visualisation
 <p align="left">
   <img src="icons/powerbi.svg" width="48" alt="Power BI" />
   <img src="icons/tableau.svg" width="48" alt="Tableau" />
+  <img src="icons/streamlit.svg" width="48" alt="Streamlit" />
 </p>
 
 AI Tools
@@ -43,6 +46,6 @@ AI Tools
 
 Infra & Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,gcp,bash,docker,supabase" />
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,gcp,bash,docker,supabase" />
   <img src="icons/ghostty.svg" width="48" alt="Ghostty" />
 </p>
