@@ -46,5 +46,3 @@ Infra & Tools
   <img src="https://skillicons.dev/icons?i=git,github,gcp,bash,docker,supabase" />
   <img src="icons/ghostty.svg" width="48" alt="Ghostty" />
 </p>
-
-Building with Claude Code. Testing local models with Ollama.
