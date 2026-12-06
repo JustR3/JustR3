@@ -21,13 +21,30 @@
 ### Tech Stack
 
 Languages
-<p align="left"> <img src="https://skillicons.dev/icons?i=py,latex" /> </p>
+<p align="left"> <img src="https://skillicons.dev/icons?i=py,r,latex" /> </p>
+
 Data
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,anaconda" />
+  <img src="icons/databricks.svg" width="48" alt="Databricks" />
+</p>
 
+BI & Visualisation
+<p align="left">
+  <img src="icons/powerbi.svg" width="48" alt="Power BI" />
+  <img src="icons/tableau.svg" width="48" alt="Tableau" />
+</p>
 
-<p align="left"> <img src="https://skillicons.dev/icons?i=postgres,anaconda" /> </p>
+AI Tools
+<p align="left">
+  <img src="icons/claude.svg" width="48" alt="Claude" />
+  <img src="icons/ollama.svg" width="48" alt="Ollama" />
+</p>
+
 Infra & Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,gcp,bash,docker,supabase" />
+  <img src="icons/ghostty.svg" width="48" alt="Ghostty" />
+</p>
 
-
-<p align="left"> <img src="https://skillicons.dev/icons?i=git,github,gcp,bash,docker,supabase" /> </p>
 Building with Claude Code. Testing local models with Ollama.
